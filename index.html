@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌻 宇寧 宇寧 只愛寧 社群抽獎</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>🌻 宇寧 宇寧 只愛寧 社群抽獎</h1>
+
+    <div class="setupBox">
+      <div class="setupRow">
+        <label for="prizeCount">本次共有幾個獎項</label>
+        <input id="prizeCount" type="number" min="1" placeholder="請輸入數量" />
+        <button id="createPrizeBtn" type="button">建立獎項</button>
+      </div>
+    </div>
+
+    <div id="prizeArea"></div>
+
+    <hr />
+
+    <section class="recordSection">
+      <div class="sectionHeader">
+        <h2>🎉 中獎紀錄</h2>
+        <button class="resetBtn" id="resetBtn" type="button">重新開始本場抽獎</button>
+      </div>
+      <div id="recordArea" class="recordArea">
+        <div class="emptyRecord">尚未抽出任何獎項</div>
+      </div>
+    </section>
+  </div>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <h2 id="modalTitle"></h2>
+      <div id="modalTime" class="modalTime"></div>
+
+      <div id="rolling" class="rollingBox"></div>
+
+      <div id="resultBox" class="resultBox"></div>
+
+      <button id="closeModalBtn" type="button">關閉</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
